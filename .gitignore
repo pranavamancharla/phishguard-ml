@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data: downloaded and rebuilt by the scripts
+data/*
+!data/README.md
+
+# Trained models: rebuilt by "python -m src.train"
+models/*
+!models/README.md
+
+# Editors, systems and secrets
+.vscode/
+.idea/
+.DS_Store
+.env
+.streamlit/secrets.toml

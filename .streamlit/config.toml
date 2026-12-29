@@ -1,0 +1,15 @@
+[theme]
+base = "dark"
+primaryColor = "#2ecc8f"
+backgroundColor = "#0a1224"
+secondaryBackgroundColor = "#111c33"
+textColor = "#e8edf5"
+borderColor = "#26344f"
+
+[browser]
+# Do not send usage statistics to Streamlit.
+gatherUsageStats = false
+
+[server]
+# Only this computer can open the app, not others on the same network.
+address = "localhost"
